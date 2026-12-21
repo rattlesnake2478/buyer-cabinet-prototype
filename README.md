@@ -25,8 +25,6 @@
 - **ESLint (`@nuxt/eslint`) и `nuxt typecheck`** — статические проверки кода и типов.
 - **Layero CLI** — публикация статической сборки; собственный мини-сервер `scripts/serve-static.mjs` — для локальной проверки production-сборки.
 
-Исходные файлы `order.json`, `positions.csv`, `brief.md`, `invoice-demo.pdf` не изменялись. PDF скопирован в `public/materials/invoice-demo.pdf` (SHA-256 совпадает с исходным), поэтому ссылка `/materials/invoice-demo.pdf` работает и в dev-, и в production-сборке.
-
 ## Система статусов
 
 ### Обработка заявки
