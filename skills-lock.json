@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "layero": {
+      "commit": "d439f66f15212993ea2819c124b83917e8e128ee",
+      "computedHash": "b43e7ffc970608510fbc71f261ca9209882f61ec994cd6bb9629082874d173e0",
+      "skillPath": "skills/layero/SKILL.md",
+      "source": "LayeroInfra/layero-agents",
+      "sourceType": "github"
+    },
+    "layero-content-rules": {
+      "commit": "d439f66f15212993ea2819c124b83917e8e128ee",
+      "computedHash": "f7ffcdf6df100f83eea721c6445969b4206bbe668dd7a8ff70320eecf23596a6",
+      "skillPath": "skills/layero-content-rules/SKILL.md",
+      "source": "LayeroInfra/layero-agents",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
