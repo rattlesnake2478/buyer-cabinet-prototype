@@ -1,4 +1,8 @@
 {
   "analytics_enabled": false,
-  "env_vars": {}
+  "env_vars": {},
+  "project_id": "d04dbcc5-3a02-4842-b0a6-25d5f3073d70",
+  "slug": "ts-user-account",
+  "organization_slug": "rattlesnake",
+  "apex_hostname": "ts-user-account.layero.app"
 }
